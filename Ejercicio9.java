@@ -1,6 +1,6 @@
 
 /**
- * @author Jandry Alejandro Villano Sinchire
+ * @author Cameron Jorleyth Briones Jimenez 
  */
 import java.util.Scanner;
 
